@@ -1,0 +1,1422 @@
+[
+ {
+  "id": "bodhi_precinct_court_wall",
+  "label": "Court wall, sand court",
+  "status": "inferred",
+  "note": "A wall and a sand court round the tree are named in the chronicle (Mv 36.55-56). The 84 x 118 m plan, 1.8 m height, lime plaster on brick and rounded coping are invented to a scale taken from the modern enclosure. The present granite wall is 18th c. or later and is not shown.",
+  "sources": [
+   "Mahavamsa, trans. Geiger 1912"
+  ],
+  "position": [
+   -35.0,
+   1.2,
+   134.0
+  ]
+ },
+ {
+  "id": "bodhi_precinct_gates",
+  "label": "Four gateways",
+  "status": "inferred",
+  "note": "Four entrances are attested (Mv 36.25-26). Their plain stone frames and sizes are inferred from Anuradhapura door frames.",
+  "sources": [
+   "Mahavamsa, trans. Geiger 1912"
+  ],
+  "position": [
+   -35.0,
+   2,
+   148.0
+  ]
+ },
+ {
+  "id": "bodhi_precinct_gate_north",
+  "label": "Arched north gateway",
+  "status": "inferred",
+  "note": "An arched north gateway is attested for the 3rd c. (Mv 36.103). That it stood in 885, and its form of three long stones on octagonal posts, are inferred or invented.",
+  "sources": [
+   "Mahavamsa, trans. Geiger 1912"
+  ],
+  "position": [
+   -74.0,
+   3.6,
+   87.4
+  ]
+ },
+ {
+  "id": "bodhi_precinct_terrace",
+  "label": "Lower stone terrace, 34 x 38 m, 1.2 m high",
+  "status": "inferred",
+  "note": "A stone terrace round the tree is attested (Mv 36.52, 36.103). Size inferred; sloping base course, ashlar and coping slab follow retaining walls at Anuradhapura and Ritigala. The modern 6.5 m height is rejected as partly later.",
+  "sources": [
+   "Mahavamsa, trans. Geiger 1912",
+   "Site photographs studied, not used: docs/REFERENCES.md"
+  ],
+  "position": [
+   -57.0,
+   0.8,
+   154.0
+  ]
+ },
+ {
+  "id": "bodhi_precinct_lower_stairs",
+  "label": "Terrace stairs with scroll balustrades",
+  "status": "inferred",
+  "note": "Steps at four entrances are attested (Mv 36.25-26). Seven risers, worn treads and the volute balustrade on a moulded base follow surviving flights such as the one at Mirisavetiya.",
+  "sources": [
+   "Mahavamsa, trans. Geiger 1912",
+   "Site photographs studied, not used: docs/REFERENCES.md"
+  ],
+  "position": [
+   -56.0,
+   0.8,
+   148.0
+  ]
+ },
+ {
+  "id": "bodhi_precinct_guard_naga",
+  "label": "Guard stones with naga king and vase",
+  "status": "inferred",
+  "note": "A pair on the east only. Type and details follow 8th-10th c. Anuradhapura guard stones, simplified. None is documented for this stair at this date.",
+  "sources": [
+   "Site photographs studied, not used: docs/REFERENCES.md"
+  ],
+  "position": [
+   -54.8,
+   0.7,
+   146.6
+  ]
+ },
+ {
+  "id": "bodhi_precinct_guard_vase",
+  "label": "Guard stones with vase of plenty",
+  "status": "inferred",
+  "note": "Plainer vase type on the other flights. Placing is invented.",
+  "sources": [
+   "Site photographs studied, not used: docs/REFERENCES.md"
+  ],
+  "position": [
+   -72.6,
+   0.6,
+   126.8
+  ]
+ },
+ {
+  "id": "bodhi_precinct_moonstone",
+  "label": "Moonstone at the east stair",
+  "status": "inferred",
+  "note": "One only. Rings in the Anuradhapura order: flame, elephant-horse-lion-bull, creeper, geese, lotus. Size and position invented. Not the Polonnaruwa or Kandyan pattern.",
+  "sources": [
+   "Site photographs studied, not used: docs/REFERENCES.md"
+  ],
+  "position": [
+   -54.4,
+   0.15,
+   148.0
+  ]
+ },
+ {
+  "id": "bodhi_precinct_platform",
+  "label": "Moulded gallery platform",
+  "status": "inferred",
+  "note": "Fillet, cyma, torus, pilastered dado and cornice slab as on Anuradhapura monastic platforms. The 20 m size is Nillakgama scaled up.",
+  "sources": [
+   "Nillakgama bodhighara, 8th-9th c. (secondary web accounts; see docs/research/bodhi.md 2.2)",
+   "Site photographs studied, not used: docs/REFERENCES.md"
+  ],
+  "position": [
+   -64.0,
+   1.7,
+   153.0
+  ]
+ },
+ {
+  "id": "bodhi_precinct_bodhighara",
+  "label": "Roofed gallery round the tree",
+  "status": "inferred",
+  "note": "A Bodhi house here is attested several times (Mv 15.205; Cv 48.70, 51.53-59); the last rebuilding named, under Sena II, is the reason a timber roof runs close below the limbs. No excavated plan is known. A ring open to the sky over the tree is the type at Nillakgama.",
+  "sources": [
+   "Mahavamsa, trans. Geiger 1912",
+   "Culavamsa part 1, trans. Geiger 1929",
+   "Nillakgama bodhighara, 8th-9th c. (secondary web accounts; see docs/research/bodhi.md 2.2)"
+  ],
+  "position": [
+   -66.0,
+   5.4,
+   144.0
+  ]
+ },
+ {
+  "id": "bodhi_precinct_gallery_wall",
+  "label": "Plastered gallery wall with lamp niches",
+  "status": "inferred",
+  "note": "Stone base and brick wall of about 2 m as at Nillakgama. Pilasters, string course and the small flat-headed, soot-marked lamp niches are invented in a plain manner: no such niche survives to copy, and the flat head avoids any suggestion of a later arch; shown sound and only lightly weathered because Cv 51.53-59 has the house newly built in this reign; day-work tones and faint stains are invented.",
+  "sources": [
+   "Nillakgama bodhighara, 8th-9th c. (secondary web accounts; see docs/research/bodhi.md 2.2)"
+  ],
+  "position": [
+   -64.0,
+   3.2,
+   154.0
+  ]
+ },
+ {
+  "id": "bodhi_precinct_doorways",
+  "label": "Gallery doorways",
+  "status": "inferred",
+  "note": "Nillakgama has two carved doorways; four are chosen here to match the four entrances in the chronicle. Creeper relief only on the east.",
+  "sources": [
+   "Nillakgama bodhighara, 8th-9th c. (secondary web accounts; see docs/research/bodhi.md 2.2)",
+   "Mahavamsa, trans. Geiger 1912"
+  ],
+  "position": [
+   -64.0,
+   3.1,
+   148.0
+  ]
+ },
+ {
+  "id": "bodhi_precinct_roof",
+  "label": "Clay tile roof on palu timber",
+  "status": "inferred",
+  "note": "Tiles were found at Nillakgama. Flat tiles, 27 degree pitch and joinery are inferred. The chronicle gives the 6th c. house metal plates (Cv 41.65, Geiger tin, Turnour lead): recorded alternative.",
+  "sources": [
+   "Nillakgama bodhighara, 8th-9th c. (secondary web accounts; see docs/research/bodhi.md 2.2)",
+   "Culavamsa part 1, trans. Geiger 1929"
+  ],
+  "position": [
+   -65.0,
+   4.9,
+   142.0
+  ]
+ },
+ {
+  "id": "bodhi_precinct_beam_notch",
+  "label": "Rafters cut short round a limb",
+  "status": "inferred",
+  "note": "Inner eave, north side, for the story of a branch striking a beam (Cv 51.54). The exact place is invented.",
+  "sources": [
+   "Culavamsa part 1, trans. Geiger 1929"
+  ],
+  "position": [
+   -71.3,
+   4.6,
+   143.0
+  ]
+ },
+ {
+  "id": "bodhi_precinct_kerb",
+  "label": "Stone kerb of the tree plot",
+  "status": "inferred",
+  "note": "The plot is closed to visitors and nothing is shown below it.",
+  "sources": [
+   "Nillakgama bodhighara, 8th-9th c. (secondary web accounts; see docs/research/bodhi.md 2.2)"
+  ],
+  "position": [
+   -68.8,
+   2.7,
+   150.0
+  ]
+ },
+ {
+  "id": "bodhi_precinct_asana",
+  "label": "Large empty stone seat, east",
+  "status": "inferred",
+  "note": "The large eastern seat is part of the general type; size inferred. A stone throne is attested at the south gate in the 3rd c. (Mv 36.103).",
+  "sources": [
+   "Nillakgama bodhighara, 8th-9th c. (secondary web accounts; see docs/research/bodhi.md 2.2)",
+   "Mahavamsa, trans. Geiger 1912"
+  ],
+  "position": [
+   -60.8,
+   2.0,
+   152.6
+  ]
+ },
+ {
+  "id": "bodhi_precinct_altars",
+  "label": "Flower altars, north, south, west",
+  "status": "inferred",
+  "note": "Four altars, one a side, at Nillakgama. Size and mouldings inferred.",
+  "sources": [
+   "Nillakgama bodhighara, 8th-9th c. (secondary web accounts; see docs/research/bodhi.md 2.2)"
+  ],
+  "position": [
+   -88.6,
+   1.9,
+   145.1
+  ]
+ },
+ {
+  "id": "bodhi_precinct_wheel_pillars",
+  "label": "Wheel pillars at the terrace corners",
+  "status": "inferred",
+  "note": "Wheel-symbol pillars at the four corners are attested for the 3rd c. (Mv 36.103). Survival is inferred, size and form invented.",
+  "sources": [
+   "Mahavamsa, trans. Geiger 1912"
+  ],
+  "position": [
+   -57.95,
+   3.6,
+   129.95
+  ]
+ },
+ {
+  "id": "bodhi_precinct_oil_pit",
+  "label": "Stone oil cup",
+  "status": "inferred",
+  "note": "An oil pit beside the Bodhi temple is attested (Cv 42.19). Size, form and place invented.",
+  "sources": [
+   "Culavamsa part 1, trans. Geiger 1929"
+  ],
+  "position": [
+   -55.9,
+   0.2,
+   150.35
+  ]
+ },
+ {
+  "id": "bodhi_precinct_well",
+  "label": "Well kerb",
+  "status": "invented",
+  "note": "Cv 42.66 mentions a well near a Bodhi house, possibly at another monastery. Position invented.",
+  "sources": [
+   "Culavamsa part 1, trans. Geiger 1929"
+  ],
+  "position": [
+   -104.0,
+   0.6,
+   114.0
+  ]
+ },
+ {
+  "id": "bodhi_tree_trunk",
+  "label": "The Bodhi tree, stems and roots",
+  "status": "inferred",
+  "note": "A living Bodhi tree at this place in the 9th century is attested; its form is not. Shown as a clump of six fused stems leaning south-east. The lean follows Faxian (early 5th c.); six stems, 17 m height and all girths are inferred from how the species renews itself with new shoots.",
+  "sources": [
+   "Faxian, trans. Legge",
+   "Corner, Revised Handbook to the Flora of Ceylon 3",
+   "docs/research/bodhi.md"
+  ],
+  "position": [
+   -74.0,
+   6.7,
+   148.0
+  ]
+ },
+ {
+  "id": "bodhi_tree_branches",
+  "label": "Old limbs, no aerial roots",
+  "status": "inferred",
+  "note": "Broad crown about 26 x 24 m, with limbs passing over the gallery roof. The chronicle says a branch struck a beam of the building (Cv 51.53-59). Limb positions are invented. The species has no hanging aerial roots.",
+  "sources": [
+   "Culavamsa, trans. Geiger",
+   "Corner, Revised Handbook to the Flora of Ceylon 3",
+   "docs/research/bodhi.md"
+  ],
+  "position": [
+   -74.0,
+   11.7,
+   148.0
+  ]
+ },
+ {
+  "id": "bodhi_tree_leaf",
+  "label": "Leaves of Ficus religiosa",
+  "status": "inferred",
+  "note": "Leaf size, long tip and veins follow botanical descriptions of the species. Full July leaf is inferred from its dry-season leaf fall. About 165,000 leaves, by calculation.",
+  "sources": [
+   "Corner, Revised Handbook to the Flora of Ceylon 3",
+   "docs/research/bodhi.md"
+  ],
+  "position": [
+   -87.0,
+   6.1,
+   145.5
+  ]
+ },
+ {
+  "id": "bodhi_tree_prop_old",
+  "label": "Old split prop with rooted shoot",
+  "status": "inferred",
+  "note": "Faxian saw a prop pierced by a rooted shoot about 410 CE. Its survival to 885 and its present look are inferred.",
+  "sources": [
+   "Faxian, trans. Legge",
+   "docs/research/bodhi.md"
+  ],
+  "position": [
+   -72.0,
+   6.6,
+   149.5
+  ]
+ },
+ {
+  "id": "bodhi_tree_prop",
+  "label": "Forked working props",
+  "status": "invented",
+  "note": "Two timber props with cloth pads inside the plot. Number, form and place are invented; metal props are modern and not shown.",
+  "sources": [
+   "docs/research/bodhi.md"
+  ],
+  "position": [
+   -71.0,
+   6.5,
+   150.5
+  ]
+ },
+ {
+  "id": "flora_treeline",
+  "label": "Dry-zone treeline",
+  "status": "inferred",
+  "note": "Native trees of the Anuradhapura dry zone stand round the precinct. The species are attested as native; which trees stood here, their positions, sizes and density are invented. No tree is taken from a survey.",
+  "sources": [
+   "docs/research/bodhi.md 6",
+   "H. Trimen, A Hand-book to the Flora of Ceylon"
+  ],
+  "position": [
+   -60.0,
+   7,
+   -72.0
+  ]
+ },
+ {
+  "id": "flora_palu",
+  "label": "Palu, Manilkara hexandra",
+  "status": "inferred",
+  "note": "Main background tree: stout dark furrowed trunk, small notched leaves at the shoot tips. Native to the dry zone (Trimen iii).",
+  "sources": [
+   "docs/research/bodhi.md 6",
+   "H. Trimen, A Hand-book to the Flora of Ceylon"
+  ],
+  "position": [
+   -108.0,
+   6,
+   -30.0
+  ]
+ },
+ {
+  "id": "flora_mi",
+  "label": "Mi, Madhuca longifolia",
+  "status": "inferred",
+  "note": "Large tufted leaves and a dense dome; full mature leaf in July. Native (Trimen iii); its oil is named in the Mahavamsa.",
+  "sources": [
+   "docs/research/bodhi.md 6",
+   "H. Trimen, A Hand-book to the Flora of Ceylon"
+  ],
+  "position": [
+   -106.0,
+   6,
+   24.0
+  ]
+ },
+ {
+  "id": "flora_wira",
+  "label": "Wira, Drypetes sepiaria",
+  "status": "inferred",
+  "note": "Low dark evergreen of the understorey, and saplings. Native dry-zone species.",
+  "sources": [
+   "docs/research/bodhi.md 6",
+   "H. Trimen, A Hand-book to the Flora of Ceylon"
+  ],
+  "position": [
+   64.0,
+   4,
+   20.0
+  ]
+ },
+ {
+  "id": "flora_kaluwara",
+  "label": "Kaluwara, Diospyros ebenum",
+  "status": "inferred",
+  "note": "Slender dark tree of the distant line. Native.",
+  "sources": [
+   "docs/research/bodhi.md 6",
+   "H. Trimen, A Hand-book to the Flora of Ceylon"
+  ],
+  "position": [
+   62.0,
+   7,
+   -20.0
+  ]
+ },
+ {
+  "id": "flora_thorn",
+  "label": "Thorn scrub",
+  "status": "inferred",
+  "note": "Eraminiya (Ziziphus oenopolia) and andara (Dichrostachys cinerea) at the forest edge. Native status of both rests on general botanical knowledge, not on a period source.",
+  "sources": [
+   "docs/research/bodhi.md 6",
+   "H. Trimen, A Hand-book to the Flora of Ceylon"
+  ],
+  "position": [
+   -102.0,
+   1.2,
+   60.0
+  ]
+ },
+ {
+  "id": "flora_grass",
+  "label": "Dry grass and weeds",
+  "status": "invented",
+  "note": "Generic dry-season tufts and low herbs along the edge of the swept ground; not identified to species.",
+  "sources": [
+   "docs/research/bodhi.md 6",
+   "H. Trimen, A Hand-book to the Flora of Ceylon"
+  ],
+  "position": [
+   -99.0,
+   0.2,
+   -58.0
+  ]
+ },
+ {
+  "id": "ground_sand_courts",
+  "label": "Swept sand courts",
+  "status": "inferred",
+  "note": "White swept sand is attested for stupa courts and a sand court is attested for the Bodhi precinct. Its use across the palace forecourt, its depth and its pale buff colour are inferred from local quartz sand. The outline follows the invented court walls.",
+  "sources": [
+   "docs/research/bodhi.md 7.1, 7.6",
+   "Rahula, History of Buddhism in Ceylon, p. 179"
+  ],
+  "position": [
+   -62.0,
+   0.1,
+   14.0
+  ]
+ },
+ {
+  "id": "ground_broom_marks",
+  "label": "Broom marks and bare footprints",
+  "status": "inferred",
+  "note": "Sweeping sacred courts is attested as a monastic duty; the arc radius (0.6-1.1 m) and ridge height are taken from palm-rib brooms used today. The pattern of footprints and the lines people walk are invented.",
+  "sources": [
+   "docs/research/bodhi.md 7.6"
+  ],
+  "position": [
+   -70.0,
+   0.1,
+   22.0
+  ]
+ },
+ {
+  "id": "ground_approach",
+  "label": "West approach road and cart ruts",
+  "status": "inferred",
+  "note": "An earth road to the west gate. The line and width are invented; no excavated road surface is claimed.",
+  "sources": [
+   "docs/SITE_PLAN.md"
+  ],
+  "position": [
+   -110.0,
+   0.1,
+   0.0
+  ]
+ },
+ {
+  "id": "ground_procession",
+  "label": "Processional path between palace and Bodhi court",
+  "status": "inferred",
+  "note": "The two places stand about 165 m apart and were used by the same community, so a worn path is likely. Its curve and width are invented.",
+  "sources": [
+   "docs/SITE_PLAN.md"
+  ],
+  "position": [
+   -40.0,
+   0.1,
+   73.0
+  ]
+ },
+ {
+  "id": "ground_soil",
+  "label": "Red-brown dry-zone soil and dry grass",
+  "status": "inferred",
+  "note": "Reddish-brown earth is the normal dry-zone soil today and is assumed unchanged. Thin July grass; no lawn.",
+  "sources": [
+   "docs/research/bodhi.md 7.6"
+  ],
+  "position": [
+   -30.0,
+   0.1,
+   74.0
+  ]
+ },
+ {
+  "id": "ground_litter",
+  "label": "Fallen leaves, twigs and stones",
+  "status": "inferred",
+  "note": "Bodhi leaves lie thickest under the crown, plain leaves elsewhere, gathered in corners by wind and broom. Amounts are invented.",
+  "sources": [
+   "docs/research/bodhi.md 7.6"
+  ],
+  "position": [
+   -54.0,
+   0.1,
+   130.0
+  ]
+ },
+ {
+  "id": "ground_damp",
+  "label": "Damp sand beside water pots",
+  "status": "invented",
+  "note": "Watering and water offerings are attested; these particular patches are invented.",
+  "sources": [
+   "docs/research/bodhi.md 7.6"
+  ],
+  "position": [
+   -42.0,
+   0.1,
+   -5.0
+  ]
+ },
+ {
+  "id": "palace_stone_pillars",
+  "label": "Pillars: the surviving field was set up again in the 12th century.",
+  "status": "attested",
+  "note": "40 x 40 = 1,600 gneiss pillars, about 70.6 m across, 3.5 m high. Count and field size are attested; exact lines are smoothed from a published plan, and the stones seen today are not claimed to be the 9th-century ones.",
+  "sources": [
+   "Burrows, Buried Cities of Ceylon, 29-30",
+   "Forbes 1840, i, 215-216",
+   "Culavamsa 78.102-104",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -35.32,
+   2.2,
+   -0.36
+  ]
+ },
+ {
+  "id": "palace_stone_storeys",
+  "label": "Five storeys: our reading. Chronicles give nine, seven and five at different dates.",
+  "status": "inferred",
+  "note": "Lowest count in the chronicles, chosen because it makes a believable timber building.",
+  "sources": [
+   "Mahavamsa 27.24-29, 33.6-7, 36.25, 36.124",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -26.21,
+   14,
+   -7.27
+  ]
+ },
+ {
+  "id": "palace_stone_copper",
+  "label": "Copper roof: described for the first palace; assumed for this one.",
+  "status": "inferred",
+  "note": "The Mahavamsa describes copper plates on the first palace. No find of copper roof tiles from this building was traced.",
+  "sources": [
+   "Mahavamsa 27.42",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -23.77,
+   8,
+   8.67
+  ]
+ },
+ {
+  "id": "palace_stone_corner_pillars",
+  "label": "Four larger corner pillars: attested. Their exact size is ours.",
+  "status": "inferred",
+  "note": "Burrows says the corner pillars are more than double the size of the rest; Mitton gives them double thickness. No measurement was found. Ours are 1.00 x 0.70 m, five times the plan area of the split outer pillars beside them.",
+  "sources": [
+   "Burrows 1905, 46-47",
+   "Mitton 1916, 62-63",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -36.27,
+   2.0,
+   -34.3
+  ]
+ },
+ {
+  "id": "palace_stone_splint",
+  "label": "Cracked pillar mended with a stone slab and metal cramps",
+  "status": "invented",
+  "note": "No such repair is recorded here. The mend is ours.",
+  "sources": [
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -36.06,
+   1.6,
+   -26.6
+  ]
+ },
+ {
+  "id": "palace_stone_wedge_marks",
+  "label": "Quarry wedge marks",
+  "status": "attested",
+  "note": "Outer pillars are thin slabs split with wedges and still keep the marks. The size and spacing of the slots are measured by eye from photographs.",
+  "sources": [
+   "Forbes 1840, i, 216",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -35.44,
+   1.8,
+   -4.65
+  ]
+ },
+ {
+  "id": "palace_stone_inner_pillars",
+  "label": "Thicker inner pillars",
+  "status": "attested",
+  "note": "0.61 x 0.46 m, dressed. Their size is attested; how far they extended is inferred.",
+  "sources": [
+   "Forbes 1840, i, 216",
+   "Geiger, note to Culavamsa 37.62",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -15.68,
+   1.8,
+   -0.91
+  ]
+ },
+ {
+  "id": "palace_stone_lime_coat",
+  "label": "Traces of limewash on some inner pillars",
+  "status": "inferred",
+  "note": "Shown only as a thin worn film. Burrows guessed that the pillars were coated with lime plaster. It is a guess, not a find.",
+  "sources": [
+   "Burrows, 29-30",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -14.27,
+   2.0,
+   -2.38
+  ]
+ },
+ {
+  "id": "palace_stone_capitals",
+  "label": "Carved capitals with dwarf musicians",
+  "status": "inferred",
+  "note": "Twenty round the hall centre. The type is recorded on nearby buildings and loose capitals lay on the site; their place here is our choice.",
+  "sources": [
+   "Bell, ASC progress reports",
+   "Burrows 1905, 47",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -4.25,
+   3.9,
+   -1.23
+  ]
+ },
+ {
+  "id": "palace_stone_platform",
+  "label": "Platform with moulded stone edge",
+  "status": "inferred",
+  "note": "Outline from the surviving enclosure. The 0.60 m height and the moulding are invented after other platforms of the period.",
+  "sources": [
+   "OpenStreetMap way 581211013",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -36.85,
+   0.4,
+   13.03
+  ]
+ },
+ {
+  "id": "palace_stone_steps",
+  "label": "Entrance steps",
+  "status": "invented",
+  "note": "Four risers with hollow wear. Four gateways are mentioned by the chronicle; no measured steps are known for this building.",
+  "sources": [
+   "Mahavamsa 27.41",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -37.99,
+   0.4,
+   1.06
+  ]
+ },
+ {
+  "id": "palace_stone_guard_stones",
+  "label": "Guard stones and balustrades",
+  "status": "inferred",
+  "note": "A serpent-king guards the west steps, plain slabs the others. The types belong to the period; none is recorded at this building.",
+  "sources": [
+   "Bandaranayake 1974, as cited on Wikipedia, Muragala",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -38.94,
+   1.0,
+   2.59
+  ]
+ },
+ {
+  "id": "palace_stone_moonstone",
+  "label": "Moonstone",
+  "status": "inferred",
+  "note": "Half-lotus, geese, creeper, one band of elephant, lion, horse and bull, then flames: the Anuradhapura order. None is recorded at this building.",
+  "sources": [
+   "Wikipedia, Sandakada pahana",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -39.38,
+   0.05,
+   1.1
+  ]
+ },
+ {
+  "id": "palace_stone_cells",
+  "label": "Plastered brick wall and 32 cells",
+  "status": "inferred",
+  "note": "The chronicle says 32 monks were to live here; 32 cells in the outer ring is our reading. The wall line follows a published plan. Doors, vents, lamp niches and the open lobbies are invented.",
+  "sources": [
+   "Culavamsa 51.69-71",
+   "Bandaranayake plan, reproduced in Amerasinghe fig. 24",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -32.62,
+   2.2,
+   -17.25
+  ]
+ },
+ {
+  "id": "palace_stone_floor",
+  "label": "Lime-plaster floor and brick paving",
+  "status": "inferred",
+  "note": "Lime floors are recorded on other Anuradhapura buildings; the original floor here is not known.",
+  "sources": [
+   "Bell, ASC report 1905",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -29.99,
+   0.7,
+   0.84
+  ]
+ },
+ {
+  "id": "palace_stone_image",
+  "label": "Seated image, partly screened",
+  "status": "inferred",
+  "note": "A Buddha image of gold mosaic was brought here under Sena II. Its place, posture and size are our choice and it is kept general out of respect. The relic room named in the chronicle is not shown.",
+  "sources": [
+   "Culavamsa 51.69; 42.53",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   21.99,
+   2.0,
+   -0.61
+  ]
+ },
+ {
+  "id": "palace_stone_court_wall",
+  "label": "Court wall and four gateways",
+  "status": "inferred",
+  "note": "A wall and four gateways are named in the chronicle. Every size and form is invented.",
+  "sources": [
+   "Mahavamsa 27.41",
+   "docs/research/palace.md"
+  ],
+  "position": [
+   -84.04,
+   1.6,
+   -0.15
+  ]
+ },
+ {
+  "id": "palace_storeys",
+  "label": "Four timber storeys above the stone hall",
+  "status": "inferred",
+  "note": "Five storeys in all is our reading. The chronicles give nine, seven and five at different dates and no count for Sena II; five is the lowest number with a chronicle behind it and the most cautious for timber.",
+  "sources": [
+   "Mahavamsa 27.25, 33.6-7, 36.25, 36.124 (Geiger 1912)",
+   "Culavamsa 51.69-71 (Geiger 1929)",
+   "docs/research/palace.md section 5"
+  ],
+  "position": [
+   -29.99,
+   7.8,
+   0.84
+  ]
+ },
+ {
+  "id": "palace_copper_roof",
+  "label": "Roofs of overlapping copper plates",
+  "status": "inferred",
+  "note": "Copper plates are described for the first palace of the 2nd century BCE and the name means brazen. Their use under Sena II is assumed; no securely reported find of copper roof plates from this building was located. Sheet size (about 0.70 m wide, 0.50 m exposed), welted side joints, lap, nailing, repairs in newer metal and the pattern of verdigris are invented. The recorded alternative is clay tile.",
+  "sources": [
+   "Mahavamsa 27.42 (Geiger 1912)",
+   "docs/research/palace.md sections 1 and 6"
+  ],
+  "position": [
+   -34.24,
+   5.3,
+   -8.05
+  ]
+ },
+ {
+  "id": "palace_roof_form",
+  "label": "Stepped lean-to roofs under one hipped roof",
+  "status": "inferred",
+  "note": "A stepped outline of timber upper storeys under copper plates was suggested by Geiger; the lean-to roofs and hipped top follow a reconstruction drawing attributed to Bandaranayake, seen only at second hand. The gabled dormers of that drawing are left out: nothing found supports them for this reign. Pitches and heights are invented. The lowest roof is laid flatter (20 degrees, 0.78 m overhang) than the upper ones (25 degrees) so that its eave clears the brackets; that is a modelling choice.",
+  "sources": [
+   "Geiger, note to Culavamsa 37.62",
+   "Bandaranayake 1974, drawing reproduced in Amerasinghe (second-hand)"
+  ],
+  "position": [
+   -19.82,
+   17,
+   6.56
+  ]
+ },
+ {
+  "id": "palace_bracket",
+  "label": "Splayed timber block with a carved petal band on each pillar",
+  "status": "inferred",
+  "note": "Tenoned pillar heads that carried beams, and splayed stone capitals with a carved ornamental band, are reported from Anuradhapura. The timber block is inferred from them. Its exact profile, the row of lotus petals between fillets and the raised border are invented and kept simple; that this motif was cut on timber blocks here is not known. The later Kandyan pekada with lotus ends is deliberately not used. Wear, broken tips and the plain replacement blocks are invented, block by block. The crossed pair of blocks on the four large corner pillars is invented, sized to the stone.",
+  "sources": [
+   "Bell, ASC annual report 1905",
+   "Coomaraswamy 1908, 129 and Pl. X (what to avoid)"
+  ],
+  "position": [
+   -35.4,
+   4.2,
+   -3.22
+  ]
+ },
+ {
+  "id": "palace_joinery",
+  "label": "Scarfed, pegged and wedged beams",
+  "status": "inferred",
+  "note": "No timber survives. Scarfs, pegs, cogged tie beams and projecting beam ends are ordinary hewn-timber practice chosen to suit the attested tenons; the details are invented.",
+  "sources": [
+   "Bell, ASC annual report 1905",
+   "docs/research/palace.md section 7"
+  ],
+  "position": [
+   -35.63,
+   4.45,
+   -6.08
+  ]
+ },
+ {
+  "id": "palace_hall_ceiling",
+  "label": "Beams, joists and floor boards of the hall",
+  "status": "inferred",
+  "note": "Sizes come from a first-order load check on the attested 40 by 40 pillar field. Soot stands for lamp smoke.",
+  "sources": [
+   "Culavamsa 78.104",
+   "Forbes 1840, i, 216",
+   "docs/research/palace.md section 5"
+  ],
+  "position": [
+   -24.99,
+   4.7,
+   0.7
+  ]
+ },
+ {
+  "id": "palace_upper_walls",
+  "label": "Plastered wattle panels in a timber frame",
+  "status": "inferred",
+  "note": "Lime plaster and wattle-and-daub are reported from Anuradhapura; their use in these storeys is inferred.",
+  "sources": [
+   "Bell, ASC annual report 1905",
+   "docs/research/palace.md section 6"
+  ],
+  "position": [
+   -30.25,
+   7.7,
+   -9.16
+  ]
+ },
+ {
+  "id": "palace_lattice_windows",
+  "label": "Lattice windows, shutters, boarded and blind bays",
+  "status": "inferred",
+  "note": "Window chambers are named in the chronicle and latticed windows are described on a later building at Polonnaruwa. The size, number and place of openings, every lattice pattern (square, upright, slanting), shutters, reed blinds, boarded bays and the unequal spacing of posts are invented.",
+  "sources": [
+   "Mahavamsa 27.15, 27.26",
+   "Bell, ASC annual report 1907"
+  ],
+  "position": [
+   -29.83,
+   7.7,
+   5.84
+  ]
+ },
+ {
+  "id": "palace_finial",
+  "label": "Pot-and-spike finial",
+  "status": "inferred",
+  "note": "A central pinnacle is mentioned for another reign and terracotta finials were excavated. The shape and metal are invented.",
+  "sources": [
+   "Culavamsa 46.30",
+   "Bell, ASC annual report 1907"
+  ],
+  "position": [
+   0.0,
+   31,
+   0.0
+  ]
+ },
+ {
+  "id": "palace_plate_repairs",
+  "label": "Repair patches, slipped sheets, green run-off, settlement",
+  "status": "invented",
+  "note": "Signs of age in a building under repair: neighbouring sheets renewed together, slightly sagging eaves, patched plaster and a few newer timbers. Restoration under Sena II is attested, but nothing is recorded about the building's condition.",
+  "sources": [
+   "Culavamsa 51.69-71"
+  ],
+  "position": [
+   -32.74,
+   5.7,
+   9.92
+  ]
+ },
+ {
+  "id": "palace_lashings",
+  "label": "Purlin and fibre lashings under the eave",
+  "status": "invented",
+  "note": "The rafters rest on a purlin over the tie beams, and some tie beams are bound to the plate with fibre rope. Organic bindings do not survive and none is reported from this building; this is ordinary timber practice chosen to fill the gap. The rope runs round beam, plate and pillar block together, and boards close the slot between plate and purlin; both are modelling choices.",
+  "sources": [
+   "docs/research/palace.md section 7"
+  ],
+  "position": [
+   -35.4,
+   4.85,
+   -3.21
+  ]
+ },
+ {
+  "id": "palace_window_chambers",
+  "label": "Projecting window-chambers and galleries",
+  "status": "invented",
+  "note": "Form, number and place invented; the verse describes the first palace, not this one. Seven shallow timber bays on beam ends, of five makes: open gallery, railing only, planked, plastered, latticed.",
+  "sources": [
+   "Mahavamsa 27.15 (Geiger 1912), of the first palace"
+  ],
+  "position": [
+   -30.48,
+   7.7,
+   -2.55
+  ]
+ },
+ {
+  "id": "palace_daily_life",
+  "label": "Drying robes, water jars, ladder on the roof",
+  "status": "invented",
+  "note": "Ordinary signs of a monastery in use. No source records them on this building; ochre and madder robes and earthenware jars suit the period in general.",
+  "sources": [
+   "No source; invented for the scene"
+  ],
+  "position": [
+   -34.52,
+   7.3,
+   -18.04
+  ]
+ },
+ {
+  "id": "people_monks",
+  "label": "Two monks walking in the west court",
+  "status": "inferred",
+  "note": "Shaven monks with an under-robe ending about eight finger-breadths below the knee, wrapped fully round (rule book quoted with the Mihintale tablets), and an upper robe over the left shoulder with the right bare, as on Anuradhapura images. The red-brown and faded yellow-ochre dye colours are inferred from Vinaya rules; no local dye analysis exists. The sewn strips follow the Vinaya cut-cloth rule; their layout is invented. Faces are invented. Poses and grouping are invented.",
+  "sources": [
+   "EZ I (Mihintale tablets)",
+   "Mahavagga VIII.10, VIII.29",
+   "Rahula, History of Buddhism in Ceylon, p. 284",
+   "docs/research/bodhi.md 4 and 7.8"
+  ],
+  "position": [
+   -43.0,
+   1.8,
+   -29.3
+  ]
+ },
+ {
+  "id": "people_nun",
+  "label": "Nun near the Bodhi terrace",
+  "status": "inferred",
+  "note": "Nuns are attested in this period and were given care of a Bodhi tree by Kassapa IV. Shaven head, same robe colours and both shoulders covered are inferred; robes could cover one or both shoulders.",
+  "sources": [
+   "Culavamsa 52.24",
+   "Rahula, History of Buddhism in Ceylon",
+   "docs/research/bodhi.md 4 and 7.8"
+  ],
+  "position": [
+   -59.6,
+   3,
+   147.2
+  ]
+ },
+ {
+  "id": "people_layman",
+  "label": "Layman sweeping",
+  "status": "inferred",
+  "note": "Daily sweeping of sacred courts and a cloth below the waist with bare upper body are attested in general terms. Hair knot, rolled waist, cloth length and the palm-rib broom are inferred.",
+  "sources": [
+   "Rahula, pp. 179, 245-246",
+   "docs/research/bodhi.md 4 and 7.8"
+  ],
+  "position": [
+   -53.2,
+   1.6,
+   -8.6
+  ]
+ },
+ {
+  "id": "props_lamp",
+  "label": "Clay saucer lamps",
+  "status": "attested",
+  "note": "Lamps in regular rows and cloth wicks in clarified butter, madhuka or sesame oil are attested. The pinched saucer, its 65-110 mm size, the uneven spacing and the few chipped lamps are inferred from the common South Asian type. They are shown gathered in groups where people stop, which is a choice made here; the text speaks of rows.",
+  "sources": [
+   "Mahavamsa 34.55-57",
+   "Rahula, History of Buddhism in Ceylon, p. 284",
+   "docs/research/bodhi.md 5, 7.7"
+  ],
+  "position": [
+   -88.43,
+   1.98,
+   144.55
+  ]
+ },
+ {
+  "id": "props_stonelamp",
+  "label": "Stone pillar lamp",
+  "status": "inferred",
+  "note": "No measured example from this court is known to us; a plain octagonal shaft with a cut cup.",
+  "sources": [
+   "docs/research/bodhi.md 7.7"
+  ],
+  "position": [
+   -76.7,
+   0.12,
+   169.7
+  ]
+ },
+ {
+  "id": "props_bronzelamp",
+  "label": "Plain bronze oil lamp",
+  "status": "inferred",
+  "note": "Surviving Sri Lankan bronze lamps are mostly later. Peacock, elephant and Kandyan tiered forms are left out on purpose.",
+  "sources": [
+   "Coomaraswamy, Mediaeval Sinhalese Art",
+   "docs/research/bodhi.md 5"
+  ],
+  "position": [
+   -21.96,
+   0.74,
+   1.57
+  ]
+ },
+ {
+  "id": "props_censer",
+  "label": "Clay censer",
+  "status": "inferred",
+  "note": "Burned perfumes are reported by Chinese pilgrims (after Rahula). The vessel form is inferred. No joss sticks.",
+  "sources": [
+   "docs/research/bodhi.md 5"
+  ],
+  "position": null
+ },
+ {
+  "id": "props_pot",
+  "label": "Water pots",
+  "status": "inferred",
+  "note": "Pots of water at the monastery gate for washing, sprinkling flowers and drinking are attested, 9th-10th c. Vessel profile, the coiled straw ring, the sand hollows and the resin repair are inferred.",
+  "sources": [
+   "Rahula, History of Buddhism in Ceylon",
+   "docs/research/bodhi.md 5, 7.4"
+  ],
+  "position": [
+   -71.1,
+   0.09,
+   170.4
+  ]
+ },
+ {
+  "id": "props_oiljar",
+  "label": "Oil jar",
+  "status": "inferred",
+  "note": "Oil for lamps is allotted in the Mihintale tablets; the jar form is inferred. The tablets are 10th c., later than 885.",
+  "sources": [
+   "Epigraphia Zeylanica I (Mihintale tablets, 10th c.)",
+   "docs/research/bodhi.md 5"
+  ],
+  "position": [
+   -55.65,
+   0.16,
+   151.15
+  ]
+ },
+ {
+  "id": "props_ladle",
+  "label": "Long-handled ladle",
+  "status": "invented",
+  "note": "Half a coconut shell on a split stick, set beside the pots and the oil jar; another stands in a pot in the hall. No example or text for this form was found for this project; it is invented.",
+  "sources": [],
+  "position": [
+   -28.25,
+   0.61,
+   -1.57
+  ]
+ },
+ {
+  "id": "props_lotus",
+  "label": "White lotus",
+  "status": "attested",
+  "note": "Shown only as a few buds on the eastern seat. White lotus was bought for the relic house by the Mihintale tablets. How the flowers lie on the stone is inferred. The tablets are 10th c., later than 885.",
+  "sources": [
+   "Epigraphia Zeylanica I (Mihintale tablets, 10th c.)",
+   "docs/research/bodhi.md 5"
+  ],
+  "position": [
+   -60.53,
+   2.13,
+   151.98
+  ]
+ },
+ {
+  "id": "props_lily",
+  "label": "Blue water-lilies",
+  "status": "attested",
+  "note": "120 blue water-lilies a month are allotted in the Mihintale tablets. Modelled as Nymphaea nouchali, the native species. The tablets are 10th c., later than 885.",
+  "sources": [
+   "Epigraphia Zeylanica I (Mihintale tablets, 10th c.)",
+   "docs/research/bodhi.md 5, 6"
+  ],
+  "position": [
+   -88.7,
+   1.99,
+   145.09
+  ]
+ },
+ {
+  "id": "props_jasmine",
+  "label": "Jasmine",
+  "status": "attested",
+  "note": "Jasmine is named as an offering in the Mahavamsa.",
+  "sources": [
+   "Mahavamsa (sumana, jati)",
+   "docs/research/bodhi.md 5"
+  ],
+  "position": [
+   -88.58,
+   1.97,
+   144.9
+  ]
+ },
+ {
+  "id": "props_sapu",
+  "label": "Sapu flowers",
+  "status": "inferred",
+  "note": "Magnolia champaca. The Mahavamsa names campaka among offerings, but the tree is not native: it is called a very ancient introduction, and its presence here about 885 is inferred. Colour, wilting and heaping are modelled from the living species.",
+  "sources": [
+   "Mahavamsa (campaka)",
+   "docs/research/bodhi.md 5, 6"
+  ],
+  "position": [
+   -88.5,
+   2.0,
+   145.0
+  ]
+ },
+ {
+  "id": "props_na",
+  "label": "Na flowers",
+  "status": "inferred",
+  "note": "Mesua ferrea is native, but to the moist lowlands; at Anuradhapura it would have been planted or carried in. No text read for this project names it as an offering here. Fallen petals, pollen and heaping are invented detail.",
+  "sources": [
+   "docs/research/bodhi.md 6"
+  ],
+  "position": [
+   -88.59,
+   1.97,
+   144.98
+  ]
+ },
+ {
+  "id": "props_tray",
+  "label": "Leaf and wicker trays",
+  "status": "inferred",
+  "note": "Everyday perishable vessels leave no trace here; pinned-leaf plates and split-cane trays are inferred from regional craft.",
+  "sources": [
+   "docs/research/bodhi.md 7.7"
+  ],
+  "position": [
+   -88.68,
+   2.04,
+   144.71
+  ]
+ },
+ {
+  "id": "props_mat",
+  "label": "Woven reed mats",
+  "status": "inferred",
+  "note": "Mats as monastic seating are normal in the texts. Weave, size and binding are inferred.",
+  "sources": [
+   "docs/research/bodhi.md 7.7"
+  ],
+  "position": [
+   -89.95,
+   1.35,
+   144.98
+  ]
+ },
+ {
+  "id": "props_seat_low",
+  "label": "Low plank seat",
+  "status": "invented",
+  "note": "A plain worn plank on two solid blocks. The form is the simplest that works and is inferred. General knowledge, not checked against a source for this project.",
+  "sources": [],
+  "position": [
+   -18.11,
+   0.74,
+   3.24
+  ]
+ },
+ {
+  "id": "props_seat_preaching",
+  "label": "Preaching seat",
+  "status": "invented",
+  "note": "A preacher's seat is named in the texts, but no 9th-century wooden example survives. This plain platform seat is invented. General knowledge, not checked against a source for this project.",
+  "sources": [],
+  "position": null
+ },
+ {
+  "id": "props_book",
+  "label": "Palm-leaf manuscripts",
+  "status": "invented",
+  "note": "Palm-leaf books were in use, but no Sri Lankan leaf of this date is known to survive in this form. The writing is deliberately illegible and copies no text. General knowledge, not checked against a source for this project.",
+  "sources": [],
+  "position": [
+   -22.94,
+   0.76,
+   4.15
+  ]
+ },
+ {
+  "id": "props_bowl",
+  "label": "Begging bowl",
+  "status": "invented",
+  "note": "Monks' bowls of clay or iron are required by the Vinaya. Profile inferred. General knowledge, not checked against a source for this project.",
+  "sources": [],
+  "position": [
+   -22.15,
+   0.76,
+   2.85
+  ]
+ },
+ {
+  "id": "props_fan",
+  "label": "Palm-leaf fan",
+  "status": "inferred",
+  "note": "A fan is listed among emblems in the Mahavamsa. This round pleated leaf form is inferred.",
+  "sources": [
+   "Mahavamsa",
+   "docs/research/bodhi.md 5"
+  ],
+  "position": [
+   -17.63,
+   0.75,
+   2.61
+  ]
+ },
+ {
+  "id": "props_broom",
+  "label": "Palm-rib broom",
+  "status": "inferred",
+  "note": "Swept sand courts are attested; the short tied bundle is inferred. No long handle.",
+  "sources": [
+   "Rahula p. 179",
+   "docs/research/bodhi.md 7.6"
+  ],
+  "position": [
+   -87.2,
+   1.35,
+   134.6
+  ]
+ },
+ {
+  "id": "props_robe",
+  "label": "Folded robe",
+  "status": "inferred",
+  "note": "Undecorated ochre cotton, folded.",
+  "sources": [
+   "docs/research/bodhi.md 4"
+  ],
+  "position": [
+   -61.0,
+   2.19,
+   153.25
+  ]
+ },
+ {
+  "id": "props_flag",
+  "label": "Cotton flags on bamboo poles",
+  "status": "invented",
+  "note": "Many-coloured flags are attested in the Mahavamsa, their shape is not. Strips and pennants, sizes and colours are invented. No modern Buddhist flag.",
+  "sources": [
+   "Mahavamsa",
+   "docs/research/bodhi.md 5, 7.7"
+  ],
+  "position": [
+   -93.37,
+   2.44,
+   156.8
+  ]
+ },
+ {
+  "id": "props_parasol",
+  "label": "White parasol",
+  "status": "inferred",
+  "note": "White parasols are royal and sacred emblems in the chronicles. Rib count, size and valance are inferred. For use over an image only.",
+  "sources": [
+   "Mahavamsa",
+   "docs/research/bodhi.md 5"
+  ],
+  "position": null
+ },
+ {
+  "id": "props_drum",
+  "label": "Barrel drum",
+  "status": "inferred",
+  "note": "A drum (bheri) marking monastic times is attested. The laced barrel form and the trestle are inferred.",
+  "sources": [
+   "Rahula, History of Buddhism in Ceylon",
+   "docs/research/bodhi.md 5"
+  ],
+  "position": [
+   -38.0,
+   0.15,
+   151.6
+  ]
+ },
+ {
+  "id": "props_leaf",
+  "label": "Fallen Bodhi leaves and twigs",
+  "status": "inferred",
+  "note": "Leaf outline and veins follow Ficus religiosa as described by Corner. Numbers and colours for late July are inferred.",
+  "sources": [
+   "Corner, Revised Handbook to the Flora of Ceylon 3, pp. 231-237",
+   "docs/research/bodhi.md 3.2, 7.6"
+  ],
+  "position": null
+ },
+ {
+  "id": "props_rope_coil",
+  "label": "Coir rope",
+  "status": "invented",
+  "note": "Coconut-fibre rope; ordinary working material. General knowledge, not checked against a source for this project.",
+  "sources": [],
+  "position": [
+   -38.76,
+   0.15,
+   5.48
+  ]
+ }
+]

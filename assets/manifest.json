@@ -1,0 +1,78 @@
+{
+ "dir": "pak",
+ "haze": 0.0005,
+ "sound": {
+  "tree": [
+   -74,
+   14,
+   148
+  ],
+  "broom": [
+   -49,
+   0.5,
+   -10.5
+  ]
+ },
+ "walk": [
+  "palace_stone",
+  "bodhi_precinct"
+ ],
+ "zones": [
+  {
+   "name": "ground"
+  },
+  {
+   "name": "ground_grass",
+   "place": true,
+   "cell": 90,
+   "no_gi": true
+  },
+  {
+   "name": "palace_stone",
+   "place": true,
+   "cell": 200,
+   "rotY": 1.6,
+   "pillarLOD": true
+  },
+  {
+   "name": "palace_timber",
+   "rotY": 1.6
+  },
+  {
+   "name": "bodhi_precinct",
+   "place": true,
+   "cell": 200,
+   "offset": [
+    -74,
+    0,
+    148
+   ]
+  },
+  {
+   "name": "bodhi_tree",
+   "place": true,
+   "cell": 200,
+   "offset": [
+    -74,
+    2.7,
+    148
+   ]
+  },
+  {
+   "name": "flora",
+   "place": true,
+   "cell": 120
+  },
+  {
+   "name": "people",
+   "place": true,
+   "cell": 200,
+   "no_gi": true
+  },
+  {
+   "name": "props",
+   "place": true,
+   "cell": 130
+  }
+ ]
+}
